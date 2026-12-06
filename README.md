@@ -1,20 +1,71 @@
-# Hi, I'm Tobias 👋
+# Hi, I'm Tobias Hopf
 
-I build evaluations and environments for AI agents, with a focus on reliable scoring, reproducible tasks, and verifiable outcomes.
+**AI Evaluation | Coding Agents | RL Environments | Financial AI | Software Engineering**
 
-My experience spans LLM evaluation and safety, long-horizon software-engineering and ML tasks, and corporate-finance workflows. I combine hands-on Python engineering with a background in banking, treasury, and model risk validation.
+I work at the intersection of artificial intelligence, software engineering, and finance, with a focus on reliable evaluations, reproducible experiments, and verifiable outcomes.
 
-Most of my professional work lives in private repositories. Here, I share independently built projects that demonstrate how I approach benchmark design, deterministic grading, reward-hacking defenses, and statistical evaluation.
+My background combines Python engineering, LLM evaluation, benchmark design, and professional experience in banking, treasury, financial modeling, and data analysis.
 
-## What I work with
+## Featured Projects
 
-- **AI evaluation:** LLM and agent benchmarks, golden datasets, rubric design, LLM-as-judge calibration, red-teaming, and regression testing.
-- **RL environments:** Long-horizon software-engineering, ML, and finance tasks with deterministic graders, hidden tests, verifiable rewards, and reward-hacking defenses.
-- **ML & numerical engineering:** Python, PyTorch, NumPy, imitation learning, distribution shift, numerical parity testing, and performance profiling.
-- **Measurement:** Benchmark difficulty, statistical power, paired comparisons, and reproducible experiments.
-- **Finance & risk:** Corporate-finance workflows, treasury, model validation, and IFRS 9, applied to realistic tasks and evaluations.
+| Project | Focus | Technical Highlights |
+|---|---|---|
+| [BugForge 2.0](https://github.com/Tobiashopf/bugforge-env) | Coding Agents & RL Environments | Six task families, Docker isolation, deterministic grading, 482 passing tests in Phase 13, and tool-use diagnostics |
+| [Finance Workflow Bench](https://github.com/Tobiashopf/finance-workflow-bench) | Financial AI Evaluation | Six synthetic financial cases, exact monetary validation, computational cross-checks, and structured evaluation |
+| [Decision Benchmark Screening](https://github.com/Tobiashopf/decision-benchmark-screening) | Benchmark Design & Reasoning | Adversarial baselines, statistical power analysis, paired comparisons, and benchmark difficulty screening |
+| [Wealthforge](https://github.com/Tobiashopf/wealthforge) | Financial Engineering | Portfolio management, financial APIs, currency conversion, and exact decimal arithmetic |
+| [Weekforge](https://github.com/Tobiashopf/weekforge) | Software Engineering | FastAPI, SQLModel, HTMX, SQLite, automated testing, and CI |
+| [Weekloom](https://github.com/Tobiashopf/weekloom) | Python Application Development | Local-first desktop application, task dependencies, resource planning, and SQLite persistence |
 
-## Contact
+## Areas of Focus
 
-- LinkedIn: https://www.linkedin.com/in/tobias-hopf-profissional/
-- Email: tobiashopf0@gmail.com
+### AI Evaluation & Reinforcement Learning Environments
+
+- LLM and coding-agent evaluation
+- Benchmark and task design
+- Deterministic graders and verifiable rewards
+- Reward-hacking mitigation
+- Rubric design and regression testing
+- Tool-use failure analysis
+- Reproducible experimental protocols
+
+### Software & Machine Learning Engineering
+
+- Python, SQL, R, and numerical computing
+- Docker, Git, Linux, and CI/CD
+- pytest, debugging, and software validation
+- REST APIs and application development
+- Statistical analysis and machine learning
+
+### Financial AI & Quantitative Analysis
+
+- Financial modeling and forecasting
+- Treasury and asset-liability management
+- Financial risk and IFRS 9
+- Cash flow and liquidity analysis
+- Financial workflow automation
+- Domain-specific AI evaluation
+
+## Datasets & Reproducible Research
+
+I publish evaluation datasets and supporting documentation on Hugging Face, emphasizing traceability, reproducibility, and transparent reporting of experimental limitations.
+
+- [Hugging Face Profile](https://huggingface.co/Tobiashopf)
+- [BugForge Agent Evaluation Dataset](https://huggingface.co/datasets/Tobiashopf/bugforge-agent-evaluation)
+- [BugForge v2.0.0 Release](https://github.com/Tobiashopf/bugforge-env/releases/tag/v2.0.0)
+
+## Engineering Principles
+
+- Verifiable outcomes over plausible outputs.
+- Reproducibility over anecdotal results.
+- Reliable evaluation over superficial metrics.
+- Transparent reporting of failures and limitations.
+- Responsible use of AI-assisted development.
+
+My portfolio includes AI-assisted projects with documented methodologies, implementation decisions, validation procedures, and experimental limitations.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/tobias-hopf-profissional/)
+- [Hugging Face](https://huggingface.co/Tobiashopf)
+- Open to remote opportunities in AI Evaluation, Coding Agents, Software Engineering, and Financial AI.
